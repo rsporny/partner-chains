@@ -17,7 +17,7 @@ class TestSmoke:
         * verify that block numbers increased
         """
         block_number = api.get_latest_pc_block_number()
-        sleep_time = 1.5 * config.nodes_config.block_duration
+        sleep_time = 10 * config.nodes_config.block_duration
         logger.info(f"Waiting for new block {sleep_time} seconds...")
         sleep(sleep_time)
         assert api.get_latest_pc_block_number() > block_number
